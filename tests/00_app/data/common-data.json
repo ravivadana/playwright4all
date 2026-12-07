@@ -1,0 +1,687 @@
+{
+    "IsOnline":true,
+    "MonthNames": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+    ],
+    "MonthShortNames": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+    ],
+    "CreditCard": {
+        "Number": "4111 1111 1111 11111",
+        "ExpiryMonth": "11",
+        "Cvv": "123",
+        "NameOnCard": "Ravi",
+        "Address1": "Apt 120, Park at Voss",
+        "Address2": "2424 S Voss Rd",
+        "ZipCode": "77057",
+        "City": "Houston",
+        "State": "TX",
+        "Country": "US",
+        "CardHolderEmail": "ravivadana@gmail.com",
+        "CardHolderPhone": "+917893734291"
+    },
+    "CompanyCountry": "US",
+    "CompanyCurrencyCode": "USD",
+    "CompanyCurrencySymbol": "$",   
+    "DefaultReservationType": "",
+    "ConfigSettleOpenMode":"",
+    "ConfigReservationOpenModel":"",
+    "TimeZone": "",
+    "DateFormate": "",
+    "TimeFormate": "",
+    "TripIds": [],
+    "Errors": [],
+    "couId": 0,
+    "TestTripsToCreateForRecivables": 2,
+    "TestTripsToCreateInvoice": 1,
+    "CompanyPrefernceLoaded": 0,
+    "CompanyPreferences": {
+        "EmailNewConfirmationsOnFirstSave": "No",
+        "ResendModifiedConfirmationsOnSave": "No"
+    },
+    "CompanyResources":{
+        "DefaultAirport":{
+          "Code":"IAH",
+          "Description":"Houston, George Bush Intercontinental Airport",
+          "State":"TX"
+        },
+        "DefaultAirport2":{
+            "Code":"HOU",
+            "Description":"HOU - William P Hobby Airport",
+            "State":"TX"
+          },
+        "DefaultAirline":{
+            "Code":"UAE",
+            "Description":"Emirates-UAE",
+            "State":"TX",
+            "FlightNo":"211"
+          }
+    },
+    "ReservationData": {
+        "Email": "ravi.vadana@xinthe.com",
+        "RefNumber": "5",
+        "SampleRoutes": {
+            "Address": [
+                {
+                    "addr_tripRtName": "Plot 202, Bojja Residency",
+                    "addr_tripRtAddr1": "RTC Complex Rd",
+                    "addr_tripRtCity": "Visakhapatnam",
+                    "addr_tripRtZip": "530002",
+                    "addr_tripRtCountry": "IN",
+                    "routeType": "PU"
+                },
+                {
+                    "addr_tripRtName": "Isakathota",
+                    "addr_tripRtAddr1": "Isakathota",
+                    "addr_tripRtCity": "Visakhapatnam",
+                    "addr_tripRtZip": "530022",
+                    "addr_tripRtCountry": "IN",
+                    "routeType": "WT"
+                },
+                {
+                    "addr_tripRtName": "Hanumanthavaka",
+                    "addr_tripRtAddr1": "Hanumanthavaka",
+                    "addr_tripRtCity": "Visakhapatnam",
+                    "addr_tripRtZip": "530040",
+                    "addr_tripRtCountry": "IN",
+                    "routeType": "ST"
+                },
+                {
+                    "addr_tripRtName": "Plot 101, TSR NRI County 2",
+                    "addr_tripRtAddr1": "Endada",
+                    "addr_tripRtCity": "Visakhapatnam",
+                    "addr_tripRtZip": "530045",
+                    "addr_tripRtCountry": "IN",
+                    "routeType": "DO"
+                },
+                {
+                    "addr_tripRtName": "Plot#123",
+                    "addr_tripRtAddr1": "2424 S Voss Rd",
+                    "addr_tripRtCity": "Houston",
+                    "addr_tripRtZip": "77057",
+                    "addr_tripRtCountry": "US",
+                    "addr_tripRtState": "TX",
+                    "routeType": "PU"
+                },
+                {
+                    "addr_tripRtName": "Chevron",
+                    "addr_tripRtAddr1": "1500 Louisiana St",
+                    "addr_tripRtCity": "Houston",
+                    "addr_tripRtZip": "77002",
+                    "addr_tripRtCountry": "US",
+                    "addr_tripRtState": "TX",
+                    "routeType": "WT"
+                },
+                {
+                    "addr_tripRtName": "5085 Westheimer Rd",
+                    "addr_tripRtAddr1": "5085 Westheimer Rd",
+                    "addr_tripRtCity": "Houston",
+                    "addr_tripRtZip": "77056",
+                    "addr_tripRtCountry": "US",
+                    "addr_tripRtState": "TX",
+                    "routeType": "ST"
+                },
+                {
+                    "addr_tripRtName": "2800 N Terminal Rd",
+                    "addr_tripRtAddr1": "George Bush Intercontinental Airport",
+                    "addr_tripRtCity": "Houston",
+                    "addr_tripRtZip": "77032",
+                    "addr_tripRtCountry": "US",
+                    "addr_tripRtState": "TX",
+                    "routeType": "DO"
+                }
+            ],
+            "Seaports": [
+                {
+                    "Code": "USNYC",
+                    "Description": "US East Coast, Hudson River",
+                    "State": "NY",
+                    "Local": "LOCAL",
+                    "Status": "ACTIVE",
+                    "PickupInstructions": {
+                        "ShortTitle": "ShortTitle",
+                        "Instructions": "Instructions"
+                    }
+                }
+            ],
+            "CruiseLine": {
+                "Name": "Royal Caribbean International",
+                "ShipeName": "Wonder of the Seas"
+            }
+        },
+        "PrintLinks": [
+            {
+                "name": "Driver Trip Sheet",
+                "url": "admin/forms/form_PRINT_tripSheet.asp?type=driver&modal=1"
+            },
+            {
+                "name": "Affiliate Farm-out Sheet",
+                "url": "admin/forms/form_PRINT_tripSheet.asp?type=aff&modal=1"
+            },
+            {
+                "name": "Customer Trip Sheet",
+                "url": "admin/forms/form_PRINT_stdconf.asp"
+            },
+            {
+                "name": "Standard Confirmation",
+                "url": "admin/forms/form_PRINT_stdconf.asp"
+            },
+            {
+                "name": "Cancellation Confirmation",
+                "url": "admin/forms/form_PRINT_cxlconf.asp"
+            },
+            {
+                "name": "Reservation Receipt",
+                "url": "admin/_forms/form_customForms_ReplaceReport.asp"
+            },
+            {
+                "name": "Greeting Sign",
+                "url": "admin/forms/form_POPUP_SignPreview.asp"
+            },
+            {
+                "name": "Affiliate Farm-out Sheet",
+                "url": "admin/_forms/form_customForms_ReplaceReport.asp"
+            }
+        ],
+        "Validations": [
+            {
+                "name": "PU Date",
+                "selector": "#tripPUDate",
+                "required": true,
+                "requiredErrorMessage": "PU Date is required!",
+                "defaultValue": "2024-01-01"
+            },
+            {
+                "name": "PU Time",
+                "selector": "#tripPUTime",
+                "required": true,
+                "requiredErrorMessage": "PU Time is required!",
+                "defaultValue": "01:01"
+            },
+            {
+                "name": "Account",
+                "selector": "#accountsBilling",
+                "required": true,
+                "requiredErrorMessage": "The Billing Contact field cannot be blank!"
+            }
+        ]
+    },
+    "Farming": {
+        "AffiliateCompanyName": "",
+        "Validations": [
+            {
+                "name": "Pick Up location",
+                "selector": "#myRoute",
+                "required": true,
+                "requiredErrorMessage": "Trip cannot be Farmed-out without Pick Up location information",
+                "defaultValue": "SelectPckupLocation"
+            },
+            {
+                "name": "Passenger Information",
+                "selector": "#passFName",
+                "required": true,
+                "requiredErrorMessage": "Trip cannot be Farmed-out without passenger information"
+            },
+            {
+                "name": "Affiliate Information",
+                "selector": "#tripAffName",
+                "required": true,
+                "requiredErrorMessage": "Affiliate not assigned or not eligible for LA Net eFarm-Out",
+                "defaultValue": "SelectAffiliate"
+            }
+        ]
+    },
+    "ORES": {
+        "PickupLocation": {
+            "Code": "IAH",
+            "Value": "George Bush Intercontinental"
+        },
+        "DropOffLocation": {
+            "Code": "HOU",
+            "Value": "William P Hobby Airport"
+        },
+        "GuestInfo": {
+            "FirstName": "Ravi",
+            "LastName": "Vadana",
+            "PhoneNumber": "+1 8888888888",
+            "Email": "billing@ravilocaldemo.com"
+        },
+        "PaymentMethodOption": "Cash",
+        "AutoAcceptNewReservations": "No"
+    },
+    "API_ACCESS_TOKEN": "",
+    "API_ACCESS_TOKEN2": "",
+    "ENV_DATA": {},
+    "PAYMENTS_DATA": {},
+    "BUNDLES": [
+        "Core",
+        "Plus",
+        "Black"
+    ],
+    "Signature": "Ravi",
+    "PWA_DATA": [],
+    "TestStartTime": "",
+    "TestEndTime": "",
+    "TestResults": [],
+    "Reports": [
+        {
+            "name": "SalesRevenueReports",
+            "InputsContainer": "form[name='report1']",
+            "DateRangeValidationMessage": "This report is limited to a range of up to 12 months. Please adjust the date range and try again.",
+            "InputFields": [],
+            "IsOnSameTab":false,
+            "ReportoutputPageUrl":"admin/forms/form_REPORTS_main.asp?stab=mainReports&action=generateReport1"
+        },
+        {
+            "name": "CustomerActivityReport",
+            "InputsContainer": "form[name='frmCustomerActivityReport']",
+            "InputFields": [],
+            "IsOnSameTab":false,
+            "ReportoutputPageUrl":"adminnew/Reports/CustomerActivity/WebView"
+        },
+        {
+            "name": "LastActivityReport",
+            "InputsContainer": "form[name='frmLastActivityReport']",
+            "InputFields": [],
+            "IsOnSameTab":false,
+            "ReportoutputPageUrl":"adminnew/Reports/LastActivity/Billings"
+        },
+        {
+            "name": "CustomerOpenBalanceStatement",
+            "InputsContainer": "form[name='frmStm']",
+            "DateRangeValidationMessage": "This report is limited to a range of up to 12 months. Please adjust the date range and try again.",
+            "InputFields": [],
+            "IsOnSameTab":false,
+            "ReportoutputPageUrl":"adminnew/Reports/OpenBalance/Reservations"
+        },
+        {
+            "name": "TransactionPaymentHistoryReport",
+            "InputsContainer": "form[id='transactionReportForm']",
+            "DateRangeValidationMessage": "This report is limited to a range of up to 12 months. Please adjust the date range and try again.",
+            "InputFields": [
+                {
+                    "name": "Alias",
+                    "selector": "select[name='companyAlias']",
+                    "type": "select",
+                    "defaultValue": "All"
+                },
+                {
+                    "name": "Billing Contact",
+                    "selector": "input[name='country3']",
+                    "type": "input",
+                    "defaultValue": ""
+                },
+                {
+                    "name": "Date From",
+                    "selector": "input[name='dateFrom']",
+                    "type": "input",
+                    "defaultValue": ""
+                },
+                {
+                    "name": "Date To",
+                    "selector": "input[name='dateTo']",
+                    "type": "input",
+                    "defaultValue": ""
+                },
+                {
+                    "name": "Trips",
+                    "selector": "input[type='radio'][name='paymentTransactionReportType']",
+                    "type": "input"
+                },
+                {
+                    "name": "Pmt Method",
+                    "selector": "select[name='paymentTypeId']",
+                    "type": "select"
+                },
+                {
+                    "name": "CC# (last 4 digits)",
+                    "selector": "input[name='creditCardLastDigits']",
+                    "type": "input"
+                },
+                {
+                    "name": "Name on Card*",
+                    "selector": "input[name='creditCardHolderName']",
+                    "type": "input"
+                },
+                {
+                    "name": "Conf#",
+                    "selector": "input[name='reservationConfirmationNumber']",
+                    "type": "input"
+                },
+                {
+                    "name": "Pmt Ref#",
+                    "selector": "input[name='referenceNumber']",
+                    "type": "input"
+                },
+                {
+                    "name": "Transaction Type",
+                    "selector": "select[name='transactionType']",
+                    "type": "select",
+                    "defaultValue": "All Types"
+                },
+                {
+                    "name": "Amount",
+                    "selector": "input[name='amount']",
+                    "type": "input"
+                },
+                {
+                    "name": "Transaction ID",
+                    "selector": "input[name='transactionNumber']",
+                    "type": "input"
+                },
+                {
+                    "name": "Auth#",
+                    "selector": "input[name='authorizationNumber']",
+                    "type": "input"
+                },
+                {
+                    "name": "Received By",
+                    "selector": "input[name='createdBy']",
+                    "type": "input"
+                },
+                {
+                    "name": "GENERATE REPORT",
+                    "selector": "input[value='GENERATE REPORT']",
+                    "type": "input"
+                }
+            ],
+            "ReportOutputColumns": {
+                "Trips": [
+                    "Date & Time",
+                    "Res#",
+                    "Description",
+                    "Pmt Type",
+                    "Trans Type",
+                    "CC#",
+                    "Trans ID#",
+                    "Ref#",
+                    "Amount"
+                ]
+            },
+            "IsOnSameTab":false,
+            "ReportoutputPageUrl":"adminnew/Reports/PaymentHistory/ReservationTransactions"
+        },
+        {
+            "name": "DailyScheduleGrid",
+            "InputsContainer": "form[name='frmGraph']",
+            "DateRangeValidationMessage": "This report is limited to a range of up to 12 months. Please adjust the date range and try again.",
+            "InputFields": [],
+            "IsOnSameTab":true,
+            "ReportoutputPageUrl":"admin/manageReports.asp?stab=mainReports&action=generateReport4"
+        },
+        {
+            "name": "ReservationManifest",
+            "InputsContainer": "form[name='frmManifest']",
+            "DateRangeValidationMessage": "This report is limited to a range of up to 12 months. Please adjust the date range and try again.",
+            "InputFields": [],
+            "IsOnSameTab":true,
+            "ReportoutputPageUrl":"admin/manageReports.asp?stab=mainReports&action=generateReport6"
+        },
+        {
+            "name": "DriverPayrollReport",
+            "InputsContainer": "form[name='frmDriver']",
+            "DateRangeValidationMessage": "This report is limited to a range of up to 12 months. Please adjust the date range and try again.",
+            "InputFields": [],
+            "IsOnSameTab":true,
+            "ReportoutputPageUrl":"admin/manageReports.asp?stab=mainReports&action=generateReport5&fromPayLog=false"
+        },
+        {
+            "name": "MonthlyRecapReports",
+            "InputsContainer": "form[name='frmRecap']",
+            "InputFields": [
+                {
+                    "name": "Recap Month",
+                    "selector": "select[name='recapMonth']",
+                    "type": "select"
+                },
+                {
+                    "name": "Recap Year",
+                    "selector": "select[name='recapYear']",
+                    "type": "select"
+                },
+                {
+                    "name": "GENERATE REPORT",
+                    "selector": "input[value='GENERATE REPORT']",
+                    "type": "button",
+                    "defaultValue": "GENERATE REPORT"
+                }
+            ],
+            "IsOnSameTab":false,
+            "ReportoutputPageUrl":"admin/manageReports.asp?stab=mainReports&action=generateReport5&fromPayLog=false",
+            "SubReports":[
+                {
+                    "Name":"Recap Summary by Car"
+                },
+                {
+                    "Name":"Recap Summary by Driver"
+                },
+                {
+                    "Name":"Recap Summary by Vehicle Type"
+                },
+                {
+                    "Name":"Recap Summary by Vehicle Type (Farm-out)"
+                },
+                {
+                    "Name":"Recap Summary by Affiliate (Farm-out)"
+                },
+                {
+                    "Name":"Recap Summary by Affiliate (Farm-out)"
+                }
+            ],
+            "ReportOutputColumns":[
+                "Trips",
+                "Total __companyCurrency__",
+                "Avg/Trip",
+                "Avg. Trip/Day",
+                "Avg.__companyCurrency__/Day",
+                "% of bus"
+            ]
+        },
+        {
+            "name": "ReservationSummaryReport",
+            "InputsContainer": "form[name='frmBooked']",
+            "IsOnSameTab":false,
+            "DateRangeValidationMessage": "This report is limited to a range of up to 12 months. Please adjust the date range and try again.",
+            "ReportoutputPageUrl":"admin/manageReports.asp?stab=mainReports&action=generateReport7",
+            "InputFields": [
+                {
+                    "name": "Exclude  Reservations",
+                    "selector": "input[name='status1']",
+                    "type": "checkbox",
+                    "defaultValue": false
+                },
+                {
+                    "name": "Sort By",
+                    "selector": "select[name='sortBy']",
+                    "type": "select",
+                    "defaultValue": "bookedDate"
+                },
+                {
+                    "name": "By User",
+                    "selector": "select[name='user']",
+                    "type": "select",
+                    "defaultValue": "000"
+                },
+                {
+                    "name": "From Date",
+                    "selector": "input[name='dateFrom']",
+                    "type": "input",
+                    "dataType": "date"
+                },
+                {
+                    "name": "To Date",
+                    "selector": "input[name='dateTo']",
+                    "type": "input",
+                    "dataType": "date"
+                }
+            ],
+            "ReportOutputColumns":[
+                "Conf#",
+                "Type",
+                "PU Date",
+                "Time",
+                "Billing Contact",
+                "Passenger",
+                "Company",
+                "Group",
+                "Routing Detail",
+                "Driver",
+                "Car",
+                "Vehicle Type",
+                "Status",
+                "Trip Total",
+                "Pmt Method"
+            ]
+        },
+        {
+            "name": "MyOfficeReports",
+            "InputsContainer": "form[name='frmReps']",
+            "InputFields": [],
+            "IsOnSameTab":true,
+            "ReportoutputPageUrl":"admin/manageReports.asp?stab=mainReports&action=showReports"
+        },
+        {
+            "name": "ReservationIncidentReport",
+            "InputsContainer": "form[name='frmIncidents']",
+            "DateRangeValidationMessage": "This report is limited to a range of up to 12 months. Please adjust the date range and try again.",
+            "InputFields": [
+                {
+                    "name": "From Date",
+                    "selector": "input[name='dateFrom']",
+                    "type": "input",
+                    "dataType": "date"
+                },
+                {
+                    "name": "To Date",
+                    "selector": "input[name='dateTo']",
+                    "type": "input",
+                    "dataType": "date"
+                },
+                {
+                    "name": "Billing Contact",
+                    "selector": "input[name='country5']",
+                    "type": "input",
+                    "dataType": "text"
+                },
+                {
+                    "name": "Company",
+                    "selector": "select[name='compName']",
+                    "type": "select",
+                    "defaultValue": "All"
+                },
+                {
+                    "name": "Affiliate",
+                    "selector": "select[name='idAff']",
+                    "type": "select",
+                    "defaultValue": "All"
+                },
+                {
+                    "name": "Driver",
+                    "selector": "select[name='idDriver']",
+                    "type": "select",
+                    "defaultValue": "All"
+                },
+                {
+                    "name": "Car",
+                    "selector": "select[name='idCar']",
+                    "type": "select",
+                    "defaultValue": "All"
+                },
+                {
+                    "name": "Unresolved Incidents Only",
+                    "selector": "input[name='unresonly']",
+                    "type": "checkbox",
+                    "defaultValue": true
+                },
+                {
+                    "name": "GENERATE REPORT",
+                    "selector": "input[name='submit']",
+                    "type": "button",
+                    "defaultValue": "GENERATE REPORT"
+                }
+            ],
+            "ReportOutputColumns":[
+               "Conf#",
+               "Type",
+               "PU Date",
+               "Time",
+               "Billing Contact",
+               "Passenger",
+               "Company",
+               "Group",
+               "Routing Detail",
+               "Driver",
+               "Car",
+               "Vehicle Type",
+               "Status",
+               "Trip Total",
+               "Pmt Method"
+            ],
+            "IsOnSameTab":false,
+            "ReportoutputPageUrl":"admin/manageReports.asp?stab=mainReports&action=generateReport12"
+        }
+    ],
+    "States":[],
+    "TimeZones":[],
+    "Occasions":[],
+    "Groups":[],
+    "Favorites":[],
+    "Sources":[],
+    "ArrangedBy":[],
+    "DriverGroups":[],
+    "PaymentMethods":[],
+    "tildLinks":[],
+    "allLinks":[],
+    "paymentsPages":[],
+    "jsContentPages":[],
+    "rateZonePageSize":0,
+    "scanJsFile":".js",
+    "iframecontentPages":[],
+    "ActiveAccount":{
+        "AccountInfo":{},
+        "FinancialData":{
+            "CreditCard":{}
+        }
+    },
+    "ActiveTrip":{},
+    "ActiveDispatcher":{ },
+    "OnlineOrFarminDispatchOptions":[
+                                        "Send SMS",
+                                        "View SMS Templates",
+                                        "Send To DA",
+                                        "Send To GPS",
+                                        "Mapping",
+                                        "Flight Tracker",
+                                        "Flight Aware",
+                                        "Flight View",
+                                        "Send Email",
+                                        "Payments",
+                                        "Print",
+                                        "Print Greeting Sign",
+                                        "Settle",
+                                        "Dispatch Log",
+                                        "Reservation Log"
+                                    ]
+}

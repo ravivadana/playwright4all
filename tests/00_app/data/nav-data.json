@@ -1,0 +1,632 @@
+[
+	{
+		"name": "Docs",
+		"url": "/docs/intro",
+		"menuitems": [
+			{
+				"name": "Getting Started",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "Installation",
+						"url": "/docs/intro"
+					},
+					{
+						"name": "Writing tests",
+						"url": "/docs/writing-tests"
+					},
+					{
+						"name": "Generating tests",
+						"url": "/docs/codegen-intro"
+					},
+					{
+						"name": "Running and debugging tests",
+						"url": "/docs/running-tests"
+					},
+					{
+						"name": "Trace viewer",
+						"url": "/docs/trace-viewer-intro"
+					},
+					{
+						"name": "Setting up CI",
+						"url": "/docs/ci-intro"
+					}
+				]
+			},
+			{
+				"name": "Guides",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "Actions",
+						"url": "/docs/input"
+					},
+					{
+						"name": "Assertions",
+						"url": "/docs/test-assertions"
+					},
+					{
+						"name": "Authentication",
+						"url": "/docs/auth"
+					},
+					{
+						"name": "Auto-waiting",
+						"url": "/docs/actionability"
+					},
+					{
+						"name": "Best Practices",
+						"url": "/docs/best-practices"
+					},
+					{
+						"name": "Browsers",
+						"url": "/docs/browsers"
+					},
+					{
+						"name": "Chrome Extensions",
+						"url": "/docs/chrome-extensions"
+					},
+					{
+						"name": "Clock",
+						"url": "/docs/clock"
+					},
+					{
+						"name": "Command line",
+						"url": "/docs/test-cli"
+					},
+					{
+						"name": "Configuration",
+						"url": "/docs/test-configuration"
+					},
+					{
+						"name": "Dialogs",
+						"url": "/docs/dialogs"
+					},
+					{
+						"name": "Downloads",
+						"url": "/docs/downloads"
+					},
+					{
+						"name": "Emulation",
+						"url": "/docs/emulation"
+					},
+					{
+						"name": "Evaluating JavaScript",
+						"url": "/docs/evaluating"
+					},
+					{
+						"name": "Events",
+						"url": "/docs/events"
+					},
+					{
+						"name": "Extensibility",
+						"url": "/docs/extensibility"
+					},
+					{
+						"name": "Fixtures",
+						"url": "/docs/test-fixtures"
+					},
+					{
+						"name": "Frames",
+						"url": "/docs/frames"
+					},
+					{
+						"name": "Handles",
+						"url": "/docs/handles"
+					},
+					{
+						"name": "Isolation",
+						"url": "/docs/browser-contexts"
+					},
+					{
+						"name": "Locators",
+						"url": "/docs/locators"
+					},
+					{
+						"name": "Mock APIs",
+						"url": "/docs/mock"
+					},
+					{
+						"name": "Navigations",
+						"url": "/docs/navigations"
+					},
+					{
+						"name": "Network",
+						"url": "/docs/network"
+					},
+					{
+						"name": "Pages",
+						"url": "/docs/pages"
+					},
+					{
+						"name": "Page Object Models",
+						"url": "/docs/pom"
+					},
+					{
+						"name": "Parallelism",
+						"url": "/docs/test-parallel"
+					},
+					{
+						"name": "Parameterize tests",
+						"url": "/docs/test-parameterize"
+					},
+					{
+						"name": "Projects",
+						"url": "/docs/test-projects"
+					},
+					{
+						"name": "Reporters",
+						"url": "/docs/test-reporters"
+					},
+					{
+						"name": "Retries",
+						"url": "/docs/test-retries"
+					},
+					{
+						"name": "Screenshots",
+						"url": "/docs/screenshots"
+					},
+					{
+						"name": "Service Workers",
+						"url": "/docs/service-workers-experimental"
+					},
+					{
+						"name": "Snapshots",
+						"url": "/docs/aria-snapshots"
+					},
+					{
+						"name": "Test generator",
+						"url": "/docs/codegen"
+					},
+					{
+						"name": "Test runners",
+						"url": "/docs/test-runners"
+					},
+					{
+						"name": "Test use options",
+						"url": "/docs/test-use-options"
+					},
+					{
+						"name": "Timeouts",
+						"url": "/docs/test-timeouts"
+					},
+					{
+						"name": "Touch events (legacy)",
+						"url": "/docs/touch-events"
+					},
+					{
+						"name": "Trace viewer",
+						"url": "/docs/trace-viewer"
+					},
+					{
+						"name": "UI Mode",
+						"url": "/docs/test-ui-mode"
+					},
+					{
+						"name": "Videos",
+						"url": "/docs/videos"
+					},
+					{
+						"name": "Visual comparisons",
+						"url": "/docs/test-snapshots"
+					},
+					{
+						"name": "Web API testing",
+						"url": "/docs/api-testing"
+					},
+					{
+						"name": "WebSocket routing",
+						"url": "/docs/mock-web-sockets"
+					},
+					{
+						"name": "Web server",
+						"url": "/docs/test-webserver"
+					}
+				]
+			},
+			{
+				"name": "Migration",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "Migrating from Protractor",
+						"url": "/docs/protractor"
+					},
+					{
+						"name": "Migrating from Puppeteer",
+						"url": "/docs/puppeteer"
+					},
+					{
+						"name": "Migrating from Testing Library",
+						"url": "/docs/testing-library"
+					}
+				]
+			},
+			{
+				"name": "Integrations",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "Docker",
+						"url": "/docs/docker"
+					},
+					{
+						"name": "Continuous Integration",
+						"url": "/docs/ci"
+					},
+					{
+						"name": "Selenium Grid",
+						"url": "/docs/selenium-grid"
+					},
+					{
+						"name": "Supported languages",
+						"url": "/docs/languages"
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "API",
+		"url": "/docs/api/class-playwright",
+		"menuitems": [
+			{
+				"name": "Playwright",
+				"url": "/docs/api/class-playwright",
+				"containerSelector": ".theme-doc-sidebar-menu"
+			},
+			{
+				"name": "Classes",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "APIRequest",
+						"url": "/docs/api/class-apirequest"
+					},
+					{
+						"name": "APIRequestContext",
+						"url": "/docs/api/class-apirequestcontext"
+					},
+					{
+						"name": "APIResponse",
+						"url": "/docs/api/class-apiresponse"
+					},
+					{
+						"name": "Browser",
+						"url": "/docs/api/class-browser"
+					},
+					{
+						"name": "BrowserContext",
+						"url": "/docs/api/class-browsercontext"
+					},
+					{
+						"name": "BrowserServer",
+						"url": "/docs/api/class-browserserver"
+					},
+					{
+						"name": "BrowserType",
+						"url": "/docs/api/class-browsertype"
+					},
+					{
+						"name": "CDPSession",
+						"url": "/docs/api/class-cdpsession"
+					},
+					{
+						"name": "Clock",
+						"url": "/docs/api/class-clock"
+					},
+					{
+						"name": "ConsoleMessage",
+						"url": "/docs/api/class-consolemessage"
+					},
+					{
+						"name": "Coverage",
+						"url": "/docs/api/class-coverage"
+					},
+					{
+						"name": "Dialog",
+						"url": "/docs/api/class-dialog"
+					},
+					{
+						"name": "Download",
+						"url": "/docs/api/class-download"
+					},
+					{
+						"name": "Electron",
+						"url": "/docs/api/class-electron"
+					},
+					{
+						"name": "ElectronApplication",
+						"url": "/docs/api/class-electronapplication"
+					},
+					{
+						"name": "ElementHandle",
+						"url": "/docs/api/class-elementhandle"
+					},
+					{
+						"name": "FileChooser",
+						"url": "/docs/api/class-filechooser"
+					},
+					{
+						"name": "Frame",
+						"url": "/docs/api/class-frame"
+					},
+					{
+						"name": "FrameLocator",
+						"url": "/docs/api/class-framelocator"
+					},
+					{
+						"name": "Keyboard",
+						"url": "/docs/api/class-keyboard"
+					},
+					{
+						"name": "Locator",
+						"url": "/docs/api/class-locator"
+					},
+					{
+						"name": "Logger",
+						"url": "/docs/api/class-logger"
+					},
+					{
+						"name": "Mouse",
+						"url": "/docs/api/class-mouse"
+					},
+					{
+						"name": "Page",
+						"url": "/docs/api/class-page"
+					},
+					{
+						"name": "PlaywrightAssertions",
+						"url": "/docs/api/class-playwrightassertions"
+					},
+					{
+						"name": "Request",
+						"url": "/docs/api/class-request"
+					},
+					{
+						"name": "Response",
+						"url": "/docs/api/class-response"
+					},
+					{
+						"name": "Route",
+						"url": "/docs/api/class-route"
+					},
+					{
+						"name": "Selectors",
+						"url": "/docs/api/class-selectors"
+					},
+					{
+						"name": "Touchscreen",
+						"url": "/docs/api/class-touchscreen"
+					},
+					{
+						"name": "Tracing",
+						"url": "/docs/api/class-tracing"
+					},
+					{
+						"name": "Video",
+						"url": "/docs/api/class-video"
+					},
+					{
+						"name": "WebError",
+						"url": "/docs/api/class-weberror"
+					},
+					{
+						"name": "WebSocket",
+						"url": "/docs/api/class-websocket"
+					},
+					{
+						"name": "WebSocketRoute",
+						"url": "/docs/api/class-websocketroute"
+					},
+					{
+						"name": "Worker",
+						"url": "/docs/api/class-worker"
+					}
+				]
+			},
+			{
+				"name": "Assertions",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "APIResponseAssertions",
+						"url": "/docs/api/class-apiresponseassertions"
+					},
+					{
+						"name": "GenericAssertions",
+						"url": "/docs/api/class-genericassertions"
+					},
+					{
+						"name": "LocatorAssertions",
+						"url": "/docs/api/class-locatorassertions"
+					},
+					{
+						"name": "PageAssertions",
+						"url": "/docs/api/class-pageassertions"
+					},
+					{
+						"name": "SnapshotAssertions",
+						"url": "/docs/api/class-snapshotassertions"
+					}
+				]
+			},
+			{
+				"name": "Test Runner",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "FullConfig",
+						"url": "/docs/api/class-fullconfig"
+					},
+					{
+						"name": "FullProject",
+						"url": "/docs/api/class-fullproject"
+					},
+					{
+						"name": "Location",
+						"url": "/docs/api/class-location"
+					},
+					{
+						"name": "Test",
+						"url": "/docs/api/class-test"
+					},
+					{
+						"name": "TestConfig",
+						"url": "/docs/api/class-testconfig"
+					},
+					{
+						"name": "TestInfo",
+						"url": "/docs/api/class-testinfo"
+					},
+					{
+						"name": "TestInfoError",
+						"url": "/docs/api/class-testinfoerror"
+					},
+					{
+						"name": "TestOptions",
+						"url": "/docs/api/class-testoptions"
+					},
+					{
+						"name": "TestProject",
+						"url": "/docs/api/class-testproject"
+					},
+					{
+						"name": "TestStepInfo",
+						"url": "/docs/api/class-teststepinfo"
+					},
+					{
+						"name": "WorkerInfo",
+						"url": "/docs/api/class-workerinfo"
+					}
+				]
+			},
+			{
+				"name": "Test Reporter",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "Reporter",
+						"url": "/docs/api/class-reporter"
+					},
+					{
+						"name": "Suite",
+						"url": "/docs/api/class-suite"
+					},
+					{
+						"name": "TestCase",
+						"url": "/docs/api/class-testcase"
+					},
+					{
+						"name": "TestError",
+						"url": "/docs/api/class-testerror"
+					},
+					{
+						"name": "TestResult",
+						"url": "/docs/api/class-testresult"
+					},
+					{
+						"name": "TestStep",
+						"url": "/docs/api/class-teststep"
+					}
+				]
+			},
+			{
+				"name": "Experimental",
+				"containerSelector": ".theme-doc-sidebar-menu",
+				"menuitems": [
+					{
+						"name": "Android",
+						"url": "/docs/api/class-android"
+					},
+					{
+						"name": "AndroidDevice",
+						"url": "/docs/api/class-androiddevice"
+					},
+					{
+						"name": "AndroidInput",
+						"url": "/docs/api/class-androidinput"
+					},
+					{
+						"name": "AndroidSocket",
+						"url": "/docs/api/class-androidsocket"
+					},
+					{
+						"name": "AndroidWebView",
+						"url": "/docs/api/class-androidwebview"
+					}
+				]
+			}
+		]
+	},
+	{
+		"name": "Node.js",
+		"containerSelector": ".navbar__items",
+		"menuitems": [
+			{
+				"name": "Node.js",
+				"url": "/"
+			},
+			{
+				"name": "Python",
+				"url": "/python/"
+			},
+			{
+				"name": "Java",
+				"url": "/java/"
+			},
+			{
+				"name": ".NET",
+				"url": "/dotnet/"
+			}
+		]
+	},
+	{
+		"name": "Community",
+		"url": "/community/welcome",
+		"menuitems": [
+			{
+				"name": "Welcome",
+				"url": "/community/welcome",
+				"containerSelector": ".theme-doc-sidebar-menu"
+			},
+			{
+				"name": "Ambassadors",
+				"url": "/community/ambassadors",
+				"containerSelector": ".theme-doc-sidebar-menu"
+			},
+			{
+				"name": "Conference Videos",
+				"url": "/community/conference-videos",
+				"containerSelector": ".theme-doc-sidebar-menu"
+			},
+			{
+				"name": "Feature Videos",
+				"url": "/community/feature-videos",
+				"containerSelector": ".theme-doc-sidebar-menu"
+			},
+			{
+				"name": "Learn Videos",
+				"url": "/community/learn-videos",
+				"containerSelector": ".theme-doc-sidebar-menu"
+			},
+			{
+				"name": "Release Videos",
+				"url": "/community/release-videos",
+				"containerSelector": ".theme-doc-sidebar-menu"
+			},
+			{
+				"name": "Live Streams",
+				"url": "/community/live-streams",
+				"containerSelector": ".theme-doc-sidebar-menu"
+			}
+		]
+	},
+	{
+		"name": "GitHub",
+		"url": "https://github.com/microsoft/playwright"
+	},
+	{
+		"name": "Discord",
+		"url": "https://aka.ms/playwright/discord"
+	}
+]

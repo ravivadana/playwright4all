@@ -1,0 +1,6 @@
+{
+    "TEST_TYPE":"READ,UPDATE,CREATE",
+    "BASE_URL":"https://playwright.com/",
+    "UserId":"admin",
+    "Password":"XXXXXXX"    
+}
