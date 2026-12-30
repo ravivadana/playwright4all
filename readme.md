@@ -5,6 +5,8 @@ This README would normally document whatever steps are necessary to get your app
 ### What is this repository for? ###
 
 * Quick summary
+* This repo is startup project to setup any public facing website, regression testing like navigation all pages of website. only thing need to update base url in env file and data/nav-data.json.
+* data/nav-data.json can generate on any AI clients like gemini,chatgpt or clause by providing url and better prompt. 
 * Version
 * [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
 
